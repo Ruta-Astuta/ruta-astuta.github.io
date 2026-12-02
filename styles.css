@@ -431,6 +431,92 @@ h2 {
   max-width: 62ch;
 }
 
+/* Stakeholders Section */
+.stakeholders-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(1.25rem, 3vw, 3rem);
+  align-items: end;
+  margin-bottom: 2.25rem;
+}
+
+.stakeholders-sub {
+  margin: 0;
+  color: var(--ink-muted);
+  max-width: 56ch;
+}
+
+.stakeholders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  background: var(--surface);
+}
+
+.stakeholder-col {
+  padding: clamp(1.5rem, 2.8vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stakeholder-col + .stakeholder-col {
+  border-left: 1px solid var(--rule);
+}
+
+.stakeholder-kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--fox-deep);
+}
+
+.stakeholder-col h3 {
+  font-size: 1.32rem;
+}
+
+.stakeholder-summary {
+  margin: 0;
+  font-weight: 500;
+  color: var(--ink);
+  font-size: 0.96rem;
+}
+
+.stakeholder-col ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: 0.93rem;
+}
+
+.stakeholder-col strong {
+  color: var(--ink);
+}
+
+.repo-tag {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.btn-light-outline {
+  background: transparent;
+  color: oklch(0.95 0.008 92);
+  border-color: oklch(0.55 0.025 228);
+}
+
+.btn-light-outline:hover,
+.btn-light-outline:focus-visible {
+  border-color: var(--fox);
+  color: oklch(0.99 0.004 92);
+}
+
 /* Ecosystem Dossier Switcher */
 .ecosystem-header {
   display: flex;
@@ -654,9 +740,16 @@ h2 {
 @media (max-width: 900px) {
   .hero-grid,
   .split-layout,
+  .stakeholders-header,
+  .stakeholders-grid,
   .dossier-panel,
   .cta-grid {
     grid-template-columns: 1fr;
+  }
+
+  .stakeholder-col + .stakeholder-col {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
   }
 
   .section-intro {
