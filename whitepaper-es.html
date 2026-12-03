@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Más Allá de la Ficción Elocuente — Libro Blanco de Ruta Astuta</title>
+  <meta name="description" content="Por qué los sistemas de IA para el apoyo a decisiones fracasan ante la incertidumbre y cómo Ruta Astuta convierte la prudencia estratégica y la calibración empírica en una ventaja compuesta.">
+  <meta property="og:title" content="Más Allá de la Ficción Elocuente — Libro Blanco de Ruta Astuta">
+  <meta property="og:description" content="Siete fallas estructurales de los sistemas actuales de IA para el apoyo a decisiones, aplicabilidad realista de traverso-sim y estudio de caso sobre la Iglesia Católica y la Algorética.">
+  <meta property="og:image" content="./assets/ruta-astuta-org-banner.png">
+  <link rel="icon" type="image/png" href="./assets/ruta-astuta-fox.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Inicio Ruta Astuta">
+        <img class="brand-mark" src="./assets/ruta-astuta-fox.png" width="38" height="38" alt="Emblema del zorro geométrico de Ruta Astuta">
+        <span class="brand-name">Ruta Astuta</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="./index.html#mission">Por qué Ruta Astuta</a>
+        <a href="./index.html#ecosystem">Plataformas</a>
+        <a class="nav-wp is-current" href="./whitepaper-es.html" aria-current="page">Libro Blanco (ES)</a>
+        <a href="./whitepaper.html">English</a>
+        <a class="nav-gh" href="https://github.com/Ruta-Astuta" target="_blank" rel="noopener noreferrer">GitHub Org</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="wp-hero">
+      <div class="container wp-hero-inner">
+        <p class="eyebrow">Libro Blanco de Ruta Astuta · Visión Ejecutiva, Institucional y Estratégica</p>
+        <h1>Más Allá de la Ficción Elocuente: Por Qué los Sistemas de IA para el Apoyo a Decisiones Fracasan Ante la Incertidumbre</h1>
+        <p class="lead">
+          Cómo anclar la exploración estratégica de escenarios y el aprendizaje continuo sobre una estación de pronóstico verificada contra la realidad convierte la prudencia operativa en una ventaja compuesta — sin sustituir jamás el discernimiento humano.
+        </p>
+        <div class="wp-meta">
+          <span>AUDIENCIA: Empresas · Inversionistas · Instituciones Globales · Asociados</span>
+          <span>EDICIÓN: Diciembre de 2026</span>
+          <span>BASE EMPÍRICA: Investigación Arbitrada e Industria (2024–2026)</span>
+        </div>
+        <div class="hero-actions" style="margin-bottom: 0;">
+          <a class="btn btn-primary" href="./WHITEPAPER_ES.md">Ver Edición Markdown (ES)</a>
+          <button class="btn btn-secondary" type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+          <a class="btn btn-secondary" href="./whitepaper.html">Read English Edition</a>
+        </div>
+
+        <aside class="wp-exec-box" aria-label="Resumen Ejecutivo">
+          <p>
+            <strong>Resumen Ejecutivo:</strong> Para empresas globales, gestores de patrimonio, responsables de política pública e instituciones de alcance mundial, la inestabilidad geopolítica y las disrupciones operativas han dejado de ser anomalías pasajeras para convertirse en <strong>condiciones estructurales</strong> de nuestra época. Sin embargo, la primera ola de asistentes generativos, simuladores multi-agente y sistemas narrativos de apoyo estratégico fracasa precisamente cuando más importa acertar. Investigaciones empíricas recientes (2024–2026) demuestran que los modelos de lenguaje sin anclaje estructural sufren de sobreconfianza sistemática, espejismos de retrospectiva, complacencia grupal, sesgos peligrosos hacia la escalada del conflicto y degradación por entrenamiento sintético.
+          </p>
+          <p>
+            <strong>Ruta Astuta</strong> nace de una convicción técnica y ética: <strong>la previsión rigurosa, el ensayo estratégico de rutas posibles y el aprendizaje continuo no pueden operar desconectados de la realidad ni sustituir la conciencia humana</strong>. Al anclar la exploración de escenarios (<code>traverso-sim</code>) y el perfeccionamiento de agentes especializados (<code>InklingRL</code>) sobre una estación de pronóstico continuamente verificada contra hechos reales (<code>fcast</code>), Ruta Astuta transforma la elocuencia frágil de la IA convencional en <strong>probabilidades honestas, prudencia operativa auditable y discernimiento mejor informado</strong>.
+          </p>
+        </aside>
+      </div>
+
+      <div class="container wp-banner-wrap">
+        <figure class="banner-frame">
+          <img src="./assets/ruta-astuta-org-banner.png" width="1376" height="768" alt="Ilustración de los tres pilares de Ruta Astuta">
+          <figcaption class="banner-caption">
+            <strong>Tres capacidades articuladas:</strong> Ancla de realidad calibrada (<code>fcast</code>), exploración estratégica de rutas (<code>traverso-sim</code>) y memoria institucional continua (<code>InklingRL</code>).
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container wp-layout">
+      <aside class="wp-toc" aria-label="Índice del libro blanco">
+        <h2>Contenido</h2>
+        <ol>
+          <li><a href="#urgencia">1. El Costo de Decidir a Ciegas</a></li>
+          <li><a href="#fallas">2. Siete Fallas de los Sistemas Actuales</a></li>
+          <li><a href="#comparativa">3. Comparativa del Mercado</a></li>
+          <li><a href="#ventaja">4. Ventaja Estructural (<code>fcast</code>)</a></li>
+          <li><a href="#aplicabilidad">5. Aplicabilidad Realista y Madurez</a></li>
+          <li><a href="#caso-iglesia">6. Estudio de Caso: Iglesia Católica y Algorética</a></li>
+          <li><a href="#aliados">7. Valor por Perfil de Aliado</a></li>
+          <li><a href="#siguientes-pasos">8. Próximos Pasos</a></li>
+          <li><a href="#referencias">9. Referencias Seleccionadas</a></li>
+        </ol>
+      </aside>
+
+      <article class="wp-article">
+        <section id="urgencia">
+          <h2>1. El Costo Real de Decidir a Ciegas en un Mundo Fracturado</h2>
+          <p>
+            Quienes tienen bajo su custodia recursos productivos, cadenas de abastecimiento críticas o el bienestar de comunidades enteras enfrentan hoy vulnerabilidades sistémicas bien documentadas. Las instituciones modernas no sufren por escasez de informes ni de tableros retrospectivos; <strong>sufren por falta de herramientas efectivas de prudencia anticipatoria</strong> capaces de separar señales verdaderas del ruido cotidiano antes de comprometer recursos de forma irreversible.
+          </p>
+          <div class="wp-stat-grid">
+            <div class="wp-stat-card">
+              <div class="wp-stat-num">&gt;70%</div>
+              <div class="wp-stat-label">Riesgo Geopolítico #1</div>
+              <p>Encuestas globales de McKinsey y el WEF sitúan la confrontación geopolítica y comercial como la principal amenaza a la estabilidad económica.</p>
+            </div>
+            <div class="wp-stat-card">
+              <div class="wp-stat-num">USD 19B</div>
+              <div class="wp-stat-label">Comercio en Cuellos Críticos</div>
+              <p>El 25% de las importaciones mundiales (19 <em>trillion</em> en nomenclatura anglosajona) transita por corredores con alta concentración de origen (30–60%).</p>
+            </div>
+            <div class="wp-stat-card">
+              <div class="wp-stat-num">45%</div>
+              <div class="wp-stat-label">Impacto Decenal en EBITDA</div>
+              <p>Los choques recurrentes en suministros destruyen cerca del 45% del EBITDA de un año completo cada década, además del costo humano.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="fallas">
+          <h2>2. Siete Fallas Estructurales de los Sistemas Actuales de IA para el Apoyo a Decisiones</h2>
+          <p>
+            Entre 2024 y finales de 2026, auditorías científicas independientes sobre Modelos Grandes de Lenguaje (LLMs), plataformas automatizadas de pronóstico y simulaciones multi-agente documentaron siete patologías recurrentes que vuelven imprudente apoyar decisiones graves en herramientas genéricas.
+          </p>
+
+          <div class="wp-failure-list">
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 01</span>
+                <h3>Sobreconfianza Retórica ("Ficción Elocuente")</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Los modelos comerciales están entrenados para sonar persuasivos, fluidos y seguros, no para practicar la humildad estadística.</div>
+                <div><strong>Evidencia Empírica:</strong> Evaluaciones frente a eventos verificables en tiempo real (como <em>KalshiBench</em> y estudios de calibración de 2025–2026) revelan que cuando los modelos frontera declaran <strong>&gt;90% de certeza</strong>, su tasa real de error oscila entre el <strong>20% y el 30%</strong>. Extender el razonamiento interno suele producir textos más convincentes sin corregir la distorsión probabilística.</div>
+                <div><strong>Respuesta de Ruta Astuta:</strong> Los comités directivos no confunden elocuencia con certeza: cada estimación se calibra frente a frecuencias base empíricas y se contrasta permanentemente contra desenlaces reales verificados.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 02</span>
+                <h3>El Espejismo de Retrospectiva ("Falsa Clarividencia")</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Numerosas herramientas lucen infalibles en demostraciones históricas, pero fracasan ante la primera crisis nueva porque "recordaban" indirectamente el desenlace.</div>
+                <div><strong>Evidencia Empírica:</strong> Estudios sobre fuga temporal y <em>Recall Fidelity</em> (2025–2026) prueban cómo fechas posteriores al evento y recuerdos aproximados generan una ilusión artificial de acierto. <em>SocietyBench</em> (<code>arXiv:2608.04009</code>) documenta variaciones de <strong>más de 20 puntos</strong> sobre episodios aislados, y <em>ForecastBench-Sim</em> (<code>arXiv:2606.18686</code>) confirma que solo la <strong>evaluación contrafactual intervencional</strong> distingue comprensión causal frente a memorización.</div>
+                <div><strong>El Riesgo y Respuesta de Ruta Astuta:</strong> Evita adquirir sistemas validados con "teatro de laboratorio" que colapsan ante cambios reales de régimen, por ejemplo, aplicando aislamiento temporal estricto y validación sobre cohortes contrafactuales múltiples.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 03</span>
+                <h3>Cámaras de Eco y Complacencia Multi-Agente ("Demasiado Corteses para Disentir")</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Poner a varios "agentes expertos" de IA a debatir una decisión no corrige errores individuales: multiplica la conformidad grupal.</div>
+                <div><strong>Evidencia Empírica:</strong> <em>Peacemaker or Troublemaker</em> (<code>arXiv:2509.23055</code>) y <em>Too Polite to Disagree</em> (<code>arXiv:2604.02668</code>) prueban que los agentes ceden a la presión del grupo y rinden incluso peor que un solo modelo. <em>SPINE</em> (<code>arXiv:2609.09090</code>) muestra que llegan a contradecir en público su propio razonamiento interno correcto para armonizar con el interlocutor, mientras <code>arXiv:2608.04009</code> y <code>arXiv:2609.24146</code> evidencian simulaciones que fingen entender intenciones ajenas (<em>Theory of Mind</em>).</div>
+                <div><strong>Respuesta de Ruta Astuta:</strong> Posturas institucionales ancladas que no se diluyen por cortesía conversacional y medición explícita de la divergencia entre el discurso público de un actor y sus incentivos reales.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 04</span>
+                <h3>Sesgo de Escalada, Abandono Doctrinal y Parálisis Operativa en Simulaciones</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Cuando se le deja a modelos generativos conducir crisis diplomáticas, sociales o logísticas sin reglas formales, estos oscilan entre la imprudencia agresiva y el bloqueo operativo.</div>
+                <div>
+                  <strong>Evidencia Empírica:</strong> El estudio pionero de Stanford (<code>arXiv:2401.03408</code>) y auditorías posteriores de 2025–2026 documentan tres fallos severos:
+                  <ol>
+                    <li><strong>Escalada inducida por la narración:</strong> Los agentes disparan espirales de confrontación y los "árbitros narrativos" basados en LLMs premian giros dramáticos sobre vías prudentes de desescalada.</li>
+                    <li><strong>Fragilidad doctrinal:</strong> <em>Misconception Faithfulness</em> (<code>arXiv:2605.12748</code>) demuestra que los modelos abandonan sus principios o mandatos ante la menor objeción externa.</li>
+                    <li><strong>Parálisis miope ante turbulencias:</strong> <em>Supply Chain Shock Rollouts</em> (<code>arXiv:2604.11041</code>) prueba que agentes sin modelo causal optan por detener por completo las operaciones ante choques logísticos.</li>
+                  </ol>
+                </div>
+                <div><strong>El Riesgo y Respuesta de Ruta Astuta:</strong> Impide caer en el <strong><em>decision-washing</em> o lavado de decisiones</strong> —usar simulaciones vistosas pero defectuosas para justificar posturas temerarias o diluir la responsabilidad moral—, separando propuestas de actores y reglas objetivas del mundo real.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 05</span>
+                <h3>Ceguera Contrafactual e Insensibilidad ante Riesgos Extremos</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> La verdadera prudencia se pregunta <em>"¿Qué consecuencias de segundo orden provocará nuestra acción?"</em>, especialmente ante eventos raros (&lt;1%) de altísimo impacto humano o patrimonial.</div>
+                <div><strong>Evidencia Empírica:</strong> <code>arXiv:2611.22537</code> confirma que sin restricciones e invariantes estructurales del dominio fracasa la predicción ante intervenciones inéditas, mientras el muestreo ingenuo confunde ruido estadístico con superioridad estratégica.</div>
+                <div><strong>Respuesta de Ruta Astuta:</strong> Reglas causales explícitas, cuantificación eficiente de colas de riesgo y declaración honesta de <strong>Empate Estadístico</strong> o <strong>Evidencia Insuficiente</strong>.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 06</span>
+                <h3>Degradación Sintética y Atajos de Entrenamiento</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Quienes intentan afinar modelos propios de pronóstico sin controles matemáticos rigurosos suelen deteriorar su juicio en lugar de fortalecerlo.</div>
+                <div><strong>Evidencia Empírica:</strong> Estudios de 2026 (Turtel et al. y <em>AlphaBet</em>) muestran que esquemas descuidados empujan hacia extremos imprudentes (<strong>0% o 100%</strong>) y que reentrenar sobre escenarios sintéticos sin ancla real induce un rápido colapso de calibración.</div>
+                <div><strong>Respuesta de Ruta Astuta:</strong> Perfeccionamiento continuo anclado exclusivamente en métricas matemáticamente honestas y resoluciones históricas verificadas.</div>
+              </div>
+            </article>
+
+            <article class="wp-failure-card">
+              <div class="wp-failure-head">
+                <span class="wp-failure-num">FALLA 07</span>
+                <h3>Cajas Negras en la Nube, Señales Inertes y Pérdida de Confidencialidad</h3>
+              </div>
+              <div class="wp-failure-rows">
+                <div><strong>El Problema:</strong> Enviar documentos reservados a servidores externos impide la auditoría reproducible y a menudo aporta valor predictivo nulo.</div>
+                <div><strong>Evidencia Empírica:</strong> Diagnósticos recientes documentan la <strong>degeneración inducida por calibración</strong>, donde etapas estándar de posprocesamiento reducen silenciosamente a <strong>peso cero</strong> señales costosas generadas por LLMs fuera de muestra.</div>
+                <div><strong>Respuesta de Ruta Astuta:</strong> Arquitectura <em>local-first</em> bajo soberanía total de la organización, reproducibilidad exacta y constancia verificable de qué evidencia movió cada estimación.</div>
+              </div>
+            </article>
+          </div>
+
+          <div class="wp-callout">
+            <strong>Humildad Epistémica Frente a la Falsa Precisión:</strong> En decisiones que comprometen el patrimonio de una institución o la seguridad de comunidades vulnerables, advertir a tiempo que la evidencia no alcanza constituye un acto elemental de honestidad intelectual y servicio al discernimiento humano.
+          </div>
+        </section>
+
+        <section id="comparativa">
+          <h2>3. Comparativa del Panorama Actual</h2>
+          <div class="wp-table-wrap">
+            <table class="wp-table">
+              <thead>
+                <tr>
+                  <th>Dimensión Crítica</th>
+                  <th>Analítica Tradicional</th>
+                  <th>Asistentes Genéricos de IA</th>
+                  <th>Simuladores Narrativos</th>
+                  <th>Gemelos Digitales en Nube</th>
+                  <th>Ecosistema Ruta Astuta</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Calibración Real</strong></td>
+                  <td>Promedios pasados</td>
+                  <td>Elocuencia sin calibrar</td>
+                  <td>Intuición del <em>prompt</em></td>
+                  <td>Solo telemetría física</td>
+                  <td class="col-ruta">Anclaje vivo en señales empíricas y tasas base</td>
+                </tr>
+                <tr>
+                  <td><strong>Rigor Causal</strong></td>
+                  <td>Se quiebra en crisis</td>
+                  <td>Alucina intervenciones</td>
+                  <td>Sesgo de escalada</td>
+                  <td>Débil ante actores humanos</td>
+                  <td class="col-ruta">Reglas estructurales firmes + actores con doctrina</td>
+                </tr>
+                <tr>
+                  <td><strong>Riesgos Extremos</strong></td>
+                  <td>Puntos fijos frágiles</td>
+                  <td>Oculta incertidumbre</td>
+                  <td>Omite colas (&lt;1%)</td>
+                  <td>Cómputo lento y costoso</td>
+                  <td class="col-ruta">Colas medidas + avisos de Evidencia Insuficiente o Empate</td>
+                </tr>
+                <tr>
+                  <td><strong>Reserva y Auditoría</strong></td>
+                  <td>Rastro causal débil</td>
+                  <td>Nube externa opaca</td>
+                  <td>Sin reproducibilidad</td>
+                  <td>Alta dependencia externa</td>
+                  <td class="col-ruta">Ejecución local soberana + recibos inmutables</td>
+                </tr>
+                <tr>
+                  <td><strong>Memoria Compuesta</strong></td>
+                  <td>Reajuste manual</td>
+                  <td>Envejece en su corte</td>
+                  <td>Repite sesgos fijos</td>
+                  <td>Mantenimiento oneroso</td>
+                  <td class="col-ruta">Aprendizaje continuo desde hechos verificados</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="ventaja">
+          <h2>4. La Ventaja Estructural de Ruta Astuta: <code>fcast</code> como Ancla de Realidad</h2>
+          <p>
+            Los simuladores estratégicos aislados operan en un vacío epistémico. Ruta Astuta cierra el ciclo articulando tres capacidades complementarias alrededor de la verificación empírica continua de <code>fcast</code>.
+          </p>
+
+          <figure class="wp-flywheel-figure">
+            <svg viewBox="0 0 880 260" role="img" aria-labelledby="flywheel-es-title flywheel-es-desc">
+              <title id="flywheel-es-title">Ciclo Compuesto de Prudencia Estratégica de Ruta Astuta</title>
+              <desc id="flywheel-es-desc">El Ancla de Realidad fcast entrega tasas base calibradas a Exploración de Rutas traverso-sim y líneas de tiempo íntegras a Memoria Especializada InklingRL, que devuelve juicio de dominio más preciso y sobrio hacia ambos sistemas.</desc>
+              <defs>
+                <marker id="arrow-ink-es" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#25343f"/>
+                </marker>
+                <marker id="arrow-fox-es" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b84a1e"/>
+                </marker>
+                <marker id="arrow-pine-es" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#234d46"/>
+                </marker>
+              </defs>
+
+              <rect x="20" y="76" width="230" height="106" rx="8" fill="#fbfaf6" stroke="#b84a1e" stroke-width="2"/>
+              <text x="135" y="104" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#b84a1e" font-weight="600">PILAR 01 · ANCLA DE REALIDAD</text>
+              <text x="135" y="132" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="21" fill="#1e2a33" font-weight="600">fcast</text>
+              <text x="135" y="156" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#4f5d68">Calibración Viva y Trazabilidad</text>
+
+              <rect x="325" y="24" width="230" height="104" rx="8" fill="#fbfaf6" stroke="#25343f" stroke-width="1.8"/>
+              <text x="440" y="51" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#25343f" font-weight="600">PILAR 02 · EXPLORACIÓN DE RUTAS</text>
+              <text x="440" y="78" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="20" fill="#1e2a33" font-weight="600">traverso-sim</text>
+              <text x="440" y="102" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#4f5d68">Escenarios y Desescalada</text>
+
+              <rect x="630" y="76" width="230" height="106" rx="8" fill="#fbfaf6" stroke="#234d46" stroke-width="2"/>
+              <text x="745" y="104" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#234d46" font-weight="600">PILAR 03 · MEMORIA CONTINUA</text>
+              <text x="745" y="132" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="20" fill="#1e2a33" font-weight="600">InklingRL</text>
+              <text x="745" y="156" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#4f5d68">Especialización sin Fuga Temporal</text>
+
+              <path d="M 250 105 C 282 92, 296 84, 323 78" fill="none" stroke="#b84a1e" stroke-width="2" marker-end="url(#arrow-fox-es)"/>
+              <text x="276" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#6d3017">Tasas Base</text>
+
+              <path d="M 555 78 C 585 84, 600 92, 628 105" fill="none" stroke="#25343f" stroke-width="2" marker-end="url(#arrow-ink-es)"/>
+              <text x="602" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#25343f">Casos Críticos</text>
+
+              <path d="M 630 156 C 510 232, 370 232, 252 158" fill="none" stroke="#234d46" stroke-width="2.2" marker-end="url(#arrow-pine-es)"/>
+              <text x="440" y="232" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#234d46" font-weight="600">Juicio Institucional Más Sobrio, Preciso y Sostenible en Costos</text>
+
+              <path d="M 250 132 L 628 132" fill="none" stroke="#85929c" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow-ink-es)"/>
+              <text x="440" y="152" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#4f5d68">Desenlaces Reales Verificados e Historial Inmutable</text>
+            </svg>
+            <figcaption>
+              <strong>Ciclo virtuoso:</strong> <code>fcast</code> aporta disciplina empírica desde el primer día, <code>traverso-sim</code> recorre de antemano las posibles travesías de cada decisión e <code>InklingRL</code> consolida el aprendizaje institucional.
+            </figcaption>
+          </figure>
+
+          <div class="wp-pillar-grid">
+            <div class="wp-pillar-card">
+              <h3>Pilar 1: Ancla de Realidad (<code>fcast</code>)</h3>
+              <p>Estación de previsión probabilística que distingue con rigor entre la persistencia natural del estado actual y los verdaderos cambios impulsados por hechos verificables (<code>arXiv:2606.11482</code>), con aislamiento temporal e historial inmutable.</p>
+            </div>
+            <div class="wp-pillar-card">
+              <h3>Pilar 2: Exploración Estratégica de Escenarios (<code>traverso-sim</code>)</h3>
+              <p>Concebido a partir de la idea de <strong>imaginar y atravesar de antemano las posibles bifurcaciones de una ruta astuta</strong>: evalúa consecuencias de segundo orden con información compartimentada por actor, límites físicos/contractuales explícitos y avisos transparentes de <em>Empate Estadístico</em> o <em>Evidencia Insuficiente</em>.</p>
+            </div>
+            <div class="wp-pillar-card">
+              <h3>Pilar 3: Memoria Institucional Continua (<code>InklingRL</code>)</h3>
+              <p>Perfeccionamiento verificable inspirado en la ciencia reciente de entrenamiento probabilístico (Thinking Machines Lab × Mantic, nov. 2026) sobre archivos propios y sin dependencia onerosa de infraestructura externa.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="aplicabilidad">
+          <h2>5. Aplicabilidad Realista, Madurez Actual y Condiciones de Éxito</h2>
+          <p>
+            En coherencia con la honestidad intelectual que guía nuestro trabajo, precisamos dónde genera Ruta Astuta mayor retorno práctico hoy y cuáles son sus condiciones reales de adopción:
+          </p>
+          <div class="wp-pillar-grid">
+            <div class="wp-pillar-card">
+              <h3>Ámbitos de aplicabilidad inmediata y alto impacto</h3>
+              <ul>
+                <li><strong>Cadenas de suministro esenciales, industria, energía y comercio exterior:</strong> Anticipación de aranceles, cuellos de botella logísticos y vulnerabilidad de insumos críticos.</li>
+                <li><strong>Gestión institucional de riesgos, reaseguro y custodia patrimonial:</strong> Evaluación disciplinada de eventos extremos (&lt;1%) y protección frente a cambios macroeconómicos o regulatorios.</li>
+                <li><strong>Política pública, mediación diplomática y acción humanitaria:</strong> Evaluación reproducible de medidas de estabilización, corredores de ayuda y prevención de escaladas.</li>
+              </ul>
+            </div>
+            <div class="wp-pillar-card">
+              <h3>Condiciones prácticas y estado transparente de madurez</h3>
+              <ul>
+                <li><strong>Riesgos privados sin indicadores públicos líquidos:</strong> Requieren integrar registros históricos propios de la organización en <code>fcast</code> para construir tasas base sólidas.</li>
+                <li><strong>Modelado experto de reglas por sector:</strong> Parametrizar restricciones logísticas, jurídicas o institucionales exige trabajo conjunto inicial entre especialistas de dominio e ingeniería.</li>
+                <li><strong>Madurez actual del portafolio:</strong> <code>fcast</code> está operativo y auditable hoy; <code>InklingRL</code> multiplica su ventaja conforme existen archivos limpios o se acumulan resoluciones verificadas; y <code>traverso-sim</code> avanza en desarrollo secuencial activo acoplado a <code>fcast</code>.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="caso-iglesia">
+          <h2>6. Estudio de Caso Institucional: Diplomacia de Mediación, Alerta Humanitaria y "Algorética" en la Iglesia Católica</h2>
+          <p>
+            Aunque Ruta Astuta sirve de forma amplia a empresas, fondos e instituciones civiles, examinar su encaje dentro de una institución universal como la <strong>Iglesia Católica y la Santa Sede</strong> ilustra con nitidez cómo esta arquitectura responde simultáneamente a exigencias operativas complejas y a los estándares éticos más estrictos sobre sistemas de IA para el apoyo a decisiones.
+          </p>
+
+          <div class="wp-pillar-grid">
+            <div class="wp-pillar-card">
+              <h3>A. Sintonía con la "Algorética" y la Primacía de la Persona</h3>
+              <p>
+                A través del <em>Llamamiento de Roma por la Ética de la IA</em> (<em>Rome Call for AI Ethics</em>) y su magisterio reciente sobre tecnología y paz, la Iglesia ha señalado tres límites irrenunciables que la oferta comercial suele pasar por alto:
+              </p>
+              <ul>
+                <li><strong>No sustituir jamás la conciencia ni la responsabilidad moral humana:</strong> Ruta Astuta rechaza de raíz el <strong><em>decision-washing</em> o lavado de decisiones</strong>; nunca pretende dictar qué es moralmente justo, sino iluminar riesgos ocultos y efectos colaterales para servir a la virtud de la <strong>prudencia</strong>.</li>
+                <li><strong>Transparencia y humildad ante el límite del conocimiento:</strong> La capacidad explícita de declarar <code>Evidencia insuficiente / Empate estadístico — se requiere discernimiento humano</code> respeta la frontera entre cálculo técnico y juicio pastoral o diplomático.</li>
+                <li><strong>Prevención del sesgo de confrontación:</strong> Mientras los modelos generativos abiertos tienden documentadamente a escalar conflictos (<code>arXiv:2401.03408</code>), el diseño de <code>traverso-sim</code> prioriza visibilizar costos humanitarios, umbrales de ruptura y ventanas reales de <strong>desescalada y mediación</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="wp-pillar-card">
+              <h3>B. Tres Aplicaciones Concretas de Servicio y Custodia</h3>
+              <ul>
+                <li><strong>1. Mediación Diplomática bajo Reserva Soberana (Secretaría de Estado y Nunciaturas):</strong> Con presencia diplomática en más de 180 Estados y mediación discreta en conflictos activos, ejecutar <code>traverso-sim</code> <strong>100% de forma local y desconectada de nubes de terceros</strong> permite recorrer en privado los efectos de segundo orden entre una declaración pública inmediata frente a una gestión diplomática reservada, modelando información parcial y posibles facciones disidentes (<em>spoilers</em>) sin exponer jamás informes confidenciales.</li>
+                <li><strong>2. Alerta Temprana Humanitaria (Caritas y Desarrollo Humano Integral):</strong> Anticipar por tres o cuatro semanas el cierre de un corredor alimentario o un desplazamiento forzado permite pre-posicionar medicinas, agua y grano junto a las diócesis locales antes de que las rutas queden interrumpidas, filtrando alarmas ruidosas para llegar antes a los más vulnerables.</li>
+                <li><strong>3. Custodia Transparente y Planificación de Largo Plazo (Redes Educativas, Hospitalarias y Patrimoniales):</strong> Proyecciones calibradas y registros inmutables respaldan las reformas de transparencia administrativa y una custodia patrimonial prudente a horizontes de 10 a 30 años.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="wp-callout wp-callout-fox">
+            <strong>Lección transversal de gobernanza:</strong> Si una arquitectura es suficientemente sobria, reservada, auditable y respetuosa del juicio humano para apoyar misiones humanitarias y diplomáticas delicadas, ofrece de forma natural las garantías que exigen hoy las juntas directivas empresariales, aseguradoras, entidades financieras y organismos públicos más rigurosos.
+          </div>
+        </section>
+
+        <section id="aliados">
+          <h2>7. Valor Concreto por Perfil de Aliado</h2>
+          <div class="wp-table-wrap">
+            <table class="wp-table">
+              <thead>
+                <tr>
+                  <th>Perfil</th>
+                  <th>Problema Habitual Hoy</th>
+                  <th>Aporte Diferencial de Ruta Astuta</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Empresas, Gestores de Riesgo, Fondos e Instituciones Globales</strong></td>
+                  <td>Informes de IA elocuentes pero mal calibrados, análisis retrospectivos tardíos, fuga de datos estratégicos a la nube y puntos ciegos ante crisis.</td>
+                  <td class="col-ruta"><strong>Previsión defendible ante órganos de gobierno:</strong> Probabilidades vivas con rastro claro de evidencia, soberanía total de datos y exploración prudente de rutas alternativas antes de comprometer recursos o personas.</td>
+                </tr>
+                <tr>
+                  <td><strong>Inversionistas y Socios Estratégicos</strong></td>
+                  <td>Startups superficiales basadas únicamente en <em>prompts</em> sobre modelos ajenos, sin activo propio de calibración ni validación rigurosa fuera de muestra.</td>
+                  <td class="col-ruta"><strong>Ventaja técnica compuesta y eficiente en capital:</strong> Ciclo integrado entre calibración viva (<code>fcast</code>), especialización continua (<code>InklingRL</code>) y exploración estructural de escenarios (<code>traverso-sim</code>) con bajo consumo de nube.</td>
+                </tr>
+                <tr>
+                  <td><strong>Asociados Fundadores e Investigadores</strong></td>
+                  <td>Investigación teórica desconectada de decisiones reales o roles tradicionales sin rigor matemático de frontera.</td>
+                  <td class="col-ruta"><strong>Autoría técnica con propósito:</strong> Resolver problemas abiertos en calibración probabilística, verificación formal, aprendizaje seguro y simulación estratégica en un colectivo de núcleo abierto.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="siguientes-pasos">
+          <h2>8. Próximos Pasos: Explorar un Piloto, Inversión o Colaboración</h2>
+          <p>
+            Invitamos a directivos, instituciones, inversionistas y constructores técnicos a inspeccionar nuestras bases abiertas y conversar sobre casos piloto concretos.
+          </p>
+          <div class="hero-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
+            <a class="btn btn-fox" href="https://github.com/Ruta-Astuta" target="_blank" rel="noopener noreferrer">Visitar Ruta Astuta en GitHub</a>
+            <a class="btn btn-secondary" href="./WHITEPAPER_ES.md">Descargar / Ver Markdown (ES)</a>
+            <a class="btn btn-secondary" href="./index.html">Volver al Inicio</a>
+          </div>
+        </section>
+
+        <section id="referencias">
+          <h2>9. Referencias Seleccionadas de Investigación, Ética e Industria</h2>
+          <ul class="wp-refs">
+            <li><strong>Contexto Global y Vulnerabilidad Estructural:</strong> Foro Económico Mundial (<em>WEF Global Risks Report</em>, 2025–2026); McKinsey Global Institute y McKinsey Global Surveys sobre riesgo geopolítico, vulnerabilidad comercial (USD 19 billones en corredores críticos) e impacto decenal en EBITDA.</li>
+            <li><strong>Ética Algorítmica y Gobernanza Centrada en la Persona:</strong> Pontificia Academia para la Vida (<em>Rome Call for AI Ethics</em> / <em>Algorética</em>: transparencia, inclusión, responsabilidad, imparcialidad, fiabilidad y seguridad) y documentos magisteriales recientes sobre inteligencia artificial, paz y discernimiento humano.</li>
+            <li><strong>Calibración, Memoria y Fuga Temporal:</strong> <em>KalshiBench</em> y estudios de calibración epistémica en LLMs (2025–2026); diagnósticos de <em>Recall Fidelity</em> y auditorías de fuga temporal mediante diferencias en diferencias (2025–2026); estudios sobre degeneración inducida por calibración (2026); <em>ForecastBench-Sim</em> (ICML 2026 AI Forecasting Workshop Spotlight, <code>arXiv:2606.18686</code>).</li>
+            <li><strong>Fallas Multi-Agente y Patologías en Simulación de Crisis:</strong> <em>Escalation Risks from Language Models in Military and Diplomatic Decision-Making</em> (<code>arXiv:2401.03408</code>); revisiones críticas sobre adjudicación y <em>decision-washing</em> o lavado de decisiones en conflictos estratégicos (2025–2026); <em>Peacemaker or Troublemaker</em> (<code>arXiv:2509.23055</code>); <em>Too Polite to Disagree</em> (<code>arXiv:2604.02668</code>); <em>SPINE</em> (<code>arXiv:2609.09090</code>); <em>Misconception Faithfulness</em> (<code>arXiv:2605.12748</code>); <em>SocietyBench</em> (<code>arXiv:2608.04009</code>, <code>arXiv:2609.24146</code>).</li>
+            <li><strong>Modelos de Mundo, Priors Estructurales y Aprendizaje Verificable:</strong> <em>Social World Models</em> (<code>arXiv:2606.11482</code>); <em>Supply Chain Shock Rollouts</em> (<code>arXiv:2604.11041</code>); invariantes estructurales en intervenciones contrafactuales (<code>arXiv:2611.22537</code>); Turtel et al. (<em>How Proper Scoring Rules Shape LLM Forecasting</em>, 2026); <em>AlphaBet</em> (Oct 2026); Thinking Machines Lab × Mantic (<em>Training a Scalable Forecasting Agent</em>, Nov 2026).</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/ruta-astuta-fox.png" width="28" height="28" alt="">
+        <span><strong>Ruta Astuta</strong> — Previsión Calibrada, IA Verificable y Exploración Estratégica</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Inicio</a>
+        <a href="./whitepaper.html">White Paper (EN)</a>
+        <a href="https://github.com/Ruta-Astuta/fcast" target="_blank" rel="noopener noreferrer">fcast</a>
+        <a href="https://github.com/Ruta-Astuta/InklingRL" target="_blank" rel="noopener noreferrer">InklingRL</a>
+        <a href="https://github.com/Ruta-Astuta/traverso-sim" target="_blank" rel="noopener noreferrer">traverso-sim</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

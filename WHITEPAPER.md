@@ -3,7 +3,7 @@
 **Ruta Astuta White Paper · Executive & Strategic Overview**  
 **Prepared for:** Prospective Clients, Institutional Investors, Strategic Partners, and Founding Associates  
 **Organization:** [Ruta Astuta](https://ruta-astuta.github.io) · [GitHub](https://github.com/Ruta-Astuta) · **Date:** December 2026  
-**Web Edition:** [Read Formatted Web Edition](https://ruta-astuta.github.io/whitepaper.html)
+**Web Edition:** [Read Formatted Web Edition](https://ruta-astuta.github.io/whitepaper.html) · [Versión en Español](./WHITEPAPER_ES.md)
 
 ---
 
@@ -103,7 +103,7 @@ Standalone AI simulation vendors share a fatal structural weakness: **their simu
 
 ```mermaid
 flowchart LR
-  F["1. Live Reality Anchor (fcast)"] -->|"Calibrated Priors, Causal Graphs & Noise-Filtered Signals"| W["2. Strategic Rehearsal (wargame-sim)"]
+  F["1. Live Reality Anchor (fcast)"] -->|"Calibrated Priors, Causal Graphs & Noise-Filtered Signals"| W["2. Strategic Rehearsal (traverso-sim)"]
   F -->|"Point-in-Time Verified Timelines & Outcomes"| I["3. Continual Specialization (InklingRL)"]
   W -->|"Counterfactual Stress-Tests & Edge Scenarios"| I
   I -->|"Sharper, Lower-Cost Domain Judgment"| F
@@ -115,7 +115,7 @@ flowchart LR
 
 * **Why Competitors Struggle to Catch Up:** Building a simulation interface is easy; maintaining clean, leakage-free historical timelines, calibrated market/data ingestion, and verified out-of-sample track records takes rigorous infrastructure discipline. That live calibration gives every downstream Ruta Astuta capability a grounded head start.
 
-### Pillar 2: Disciplined Strategic Rehearsal (`wargame-sim`) — *Strategy Tested Before Capital Moves*
+### Pillar 2: Disciplined Strategic Rehearsal (`traverso-sim`) — *Strategy Tested Before Capital Moves*
 Built directly atop `fcast`'s live priors and evidence graphs, our strategic wargaming engine lets leadership teams rehearse market entries, supply disruptions, sanctions, regulatory pivots, and competitive responses before irreversible execution:
 
 * **No Omniscient Leaks (Information Compartmentation):** Rival actors act strictly on what they can realistically observe, exposing blind spots and intentional misdirection (signal-vs.-action deception) rather than assuming perfect information.
@@ -126,7 +126,7 @@ Built directly atop `fcast`'s live priors and evidence graphs, our strategic war
 Most analytics software goes stale on deployment day. Guided by modern post-training science (including scalable point-in-time forecasting reinforcement learning principles demonstrated by Thinking Machines Lab & Mantic), `InklingRL` converts verified real-world resolutions and counterfactual rehearsals into clean training signals—enabling compact, domain-specialized models to deliver frontier-grade judgment on an organization's own private history without massive cloud API bills.
 
 > [!TIP]
-> **Why the Flywheel Matters Commercial-First:** Clients can adopt `fcast` immediately for live decision intelligence today while benefiting automatically as continual specialization (`InklingRL`) and strategic stress-testing (`wargame-sim`) compound insight across every resolved quarter.
+> **Why the Flywheel Matters Commercial-First:** Clients can adopt `fcast` immediately for live decision intelligence today while benefiting automatically as continual specialization (`InklingRL`) and strategic stress-testing (`traverso-sim`) compound insight across every resolved quarter.
 
 ---
 
@@ -135,7 +135,7 @@ Most analytics software goes stale on deployment day. Guided by modern post-trai
 | Stakeholder | Core Pain Today | Tangible Edge With Ruta Astuta |
 | :--- | :--- | :--- |
 | **Enterprise Clients, Funds & Policy Teams** | Overconfident AI memos, backward-looking risk registers, cloud data leaks, and blind spots ahead of geopolitical or regulatory shocks. | **Board-defensible foresight:** Live probabilities with transparent evidence drivers, private local-first deployment, tamper-evident track records, and realistic counterfactual stress-testing before capital or policy commits. |
-| **Investors & Strategic Backers** | Thin "LLM wrapper" startups competing solely on prompts with zero defensible data moat or proof of real-world ROI. | **Structural compounding moat:** A live calibration engine (`fcast`), specialized training flywheel (`InklingRL`), and simulation studio (`wargame-sim`) built cleanly with minimal cloud burn and measurable evaluation gates. |
+| **Investors & Strategic Backers** | Thin "LLM wrapper" startups competing solely on prompts with zero defensible data moat or proof of real-world ROI. | **Structural compounding moat:** A live calibration engine (`fcast`), specialized training flywheel (`InklingRL`), and simulation studio (`traverso-sim`) built cleanly with minimal cloud burn and measurable evaluation gates. |
 | **Founding Associates & Researchers** | Siloed ML research disconnected from real decisions—or legacy analytics roles lacking modern frontier rigor. | **High-craft ownership:** Solve open problems across calibrated forecasting, safe reinforcement learning, and formal multi-agent simulation in an open-core technical collective. |
 
 ---
@@ -145,7 +145,7 @@ Most analytics software goes stale on deployment day. Guided by modern post-trai
 Whether you are scoping a supply-chain or market-foresight pilot, evaluating deep-tech infrastructure anchored in measurable proof, or looking to co-build leading-edge decision systems:
 
 * **Explore Our Overview & Ecosystem:** [https://ruta-astuta.github.io](https://ruta-astuta.github.io)
-* **Inspect Our Open-Core Foundations:** [https://github.com/Ruta-Astuta](https://github.com/Ruta-Astuta) (`fcast`, `InklingRL`, and `wargame-sim`)
+* **Inspect Our Open-Core Foundations:** [https://github.com/Ruta-Astuta](https://github.com/Ruta-Astuta) (`fcast`, `InklingRL`, and `traverso-sim`)
 
 ---
 
